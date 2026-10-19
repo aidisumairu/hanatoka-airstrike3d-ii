@@ -1,0 +1,15 @@
+# Never commit the game's files or anything generated from them (the player brings their own copy)
+*.exe
+*.dll
+*.apk
+*.tga
+*.mdl
+*.hsc
+*.scr
+*.wav
+*.mo3
+
+# Build outputs
+/build/
+/out/
+/user/
