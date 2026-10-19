@@ -8,3 +8,5 @@ it holds the standing rules and the next steps.
   source.
 - Don't commit unless asked; give the commit message at the end of a session.
 - MIT; credit the user as "aidisumairu".
+- Milestones: TASKS.md (keep it up to date). The engine is the `hanatoka` submodule: after engine commits, move it
+  forward with `git -C hanatoka pull` (or `git submodule update --remote`) and commit the new pointer here.

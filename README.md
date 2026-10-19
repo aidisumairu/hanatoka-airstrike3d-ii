@@ -9,7 +9,8 @@ game itself follows (the engine's TASKS.md).
 
 ## Build
 
-Hanatoka Engine is a git submodule (`hanatoka/`); without it, the sibling checkout `../hanatoka-engine` is used.
+Hanatoka Engine is a git submodule (`hanatoka/`, the sibling repo `../hanatoka-engine`); after cloning:
+`git submodule update --init`. Without it, the sibling checkout `../hanatoka-engine` is used. Milestones: TASKS.md.
 
     cmake --preset msvc
     cmake --build --preset msvc-debug
