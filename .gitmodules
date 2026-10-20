@@ -1,3 +1,3 @@
 [submodule "hanatoka"]
 	path = hanatoka
-	url = ../hanatoka-engine
+	url = https://github.com/aidisumairu/hanatoka-engine.git

@@ -1,6 +1,6 @@
 # AirStrike 3D II on Hanatoka Engine
 
-A native rebuild of DivoGames' **AirStrike 3D II** on [Hanatoka Engine](../hanatoka-engine), from the reverse
+A native rebuild of DivoGames' **AirStrike 3D II** on [Hanatoka Engine](https://github.com/aidisumairu/hanatoka-engine), from the reverse
 engineering of the original. **Nothing of the game is in this repo**: you need your own installed copy (a full
 version); the game's files are read from its folder at run time.
 
@@ -9,8 +9,8 @@ game itself follows (the engine's TASKS.md).
 
 ## Build
 
-Hanatoka Engine is a git submodule (`hanatoka/`, the sibling repo `../hanatoka-engine`); after cloning:
-`git submodule update --init`. Without it, the sibling checkout `../hanatoka-engine` is used. Milestones: TASKS.md.
+Hanatoka Engine is a git submodule (`hanatoka/`, https://github.com/aidisumairu/hanatoka-engine); after cloning:
+`git submodule update --init --recursive` (the engine has libhanahanu as its own submodule). Without it, the sibling checkout `../hanatoka-engine` is used. Milestones: TASKS.md.
 
     cmake --preset msvc
     cmake --build --preset msvc-debug
