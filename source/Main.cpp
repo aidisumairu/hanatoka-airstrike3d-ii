@@ -17,6 +17,7 @@ namespace
 		title.mInfo.mVersion = "0.1.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3DII;
 		title.mLogoImage = "gfx\\logo.tga";
+		title.mMenus = true;
 		// The starting upgrades per start level (G_StartingUpgrades 0x4138f0, the table at 0x48b3a8: 18 rows)
 		title.mStartingUpgrades = {
 			{ 1, 0, 0, 0, 0, 0, 0, 0, 0 },
