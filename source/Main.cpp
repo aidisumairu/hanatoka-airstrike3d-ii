@@ -17,6 +17,26 @@ namespace
 		title.mInfo.mVersion = "0.1.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3DII;
 		title.mLogoImage = "gfx\\logo.tga";
+		// The starting upgrades per start level (G_StartingUpgrades 0x4138f0, the table at 0x48b3a8: 18 rows)
+		title.mStartingUpgrades = {
+			{ 1, 0, 0, 0, 0, 0, 0, 0, 0 },
+			{ 4, 3, 0, 0, 0, 0, 0, 0, 0 },
+			{ 4, 5, 0, 0, 0, 0, 0, 0, 0 },
+			{ 4, 5, 3, 0, 0, 0, 0, 0, 0 },
+			{ 0, 5, 7, 0, 0, 0, 0, 0, 0 },
+			{ 0, 5, 7, 3, 0, 0, 0, 0, 0 },
+			{ 0, 0, 7, 3, 0, 0, 0, 5, 0 },
+			{ 0, 0, 7, 3, 0, 0, 0, 5, 0 },
+			{ 0, 0, 7, 5, 0, 0, 0, 5, 0 },
+			{ 0, 0, 7, 8, 0, 0, 3, 5, 0 },
+			{ 0, 0, 7, 8, 0, 0, 4, 5, 0 },
+			{ 0, 0, 7, 8, 0, 5, 4, 5, 0 },
+			{ 0, 0, 7, 8, 3, 5, 4, 5, 0 },
+			{ 0, 0, 7, 8, 5, 5, 4, 5, 0 },
+			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 },
+			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 },
+			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 },
+			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 } };
 		title.mVersions.push_back({ "2.51", {
 			{ "data/pak0.apk", "39deddc3d0b26b2af946bdac5db2d155fbfb5c70" },
 			{ "data/pak1.apk", "04777a73fbe40da0760a44caf8ebfee17a69a947" },
