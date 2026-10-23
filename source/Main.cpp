@@ -5,6 +5,8 @@
 #include "airstrike/game/AirStrikeGame.h"
 #include "hanatoka/app/Main.h"
 
+#include <string>
+
 
 namespace
 {
@@ -38,6 +40,17 @@ namespace
 			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 },
 			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 },
 			{ 0, 0, 7, 8, 5, 5, 4, 5, 3 } };
+		// The progress' defaults (game.bin's tables in the executable: the helicopters 0x49ddf8, the levels 0x49df60, the
+		// top scores 0x49db78) and the helicopters' names (0x49cbec)
+		title.mProgress.mHelicopters = { { "player_1", true }, { "player_2", false }, { "player_4", false },
+			{ "player_6", false }, { "player_5", false }, { "player_3", false } };
+		for (int level = 1; level <= 18; ++level)
+			title.mProgress.mLevels.push_back({ "mission" + std::to_string(level), level <= 2 });
+		title.mProgress.mScores = { { "Divo Master", 1000000, 6 }, { "Dennis", 900000, 5 }, { "Terminator", 800000, 5 },
+			{ "Walter", 700000, 4 }, { "Phil", 600000, 4 }, { "James", 500000, 3 }, { "Marianne", 400000, 3 },
+			{ "Chris", 300000, 3 }, { "Smasher", 250000, 2 }, { "Greg Gizmo", 200000, 2 }, { "Alex. B. Blom", 150000, 2 },
+			{ "Sam", 100000, 1 }, { "Jennifer", 75000, 1 }, { "Turner", 50000, 1 }, { "Linda", 30000, 0 } };
+		title.mHelicopterNames = { "Green Viper", "Sky Keeper", "Steel Falcon", "Venomous Thorn", "DG 17-F", "Lava Hammer" };
 		title.mVersions.push_back({ "2.51", {
 			{ "data/pak0.apk", "39deddc3d0b26b2af946bdac5db2d155fbfb5c70" },
 			{ "data/pak1.apk", "04777a73fbe40da0760a44caf8ebfee17a69a947" },
