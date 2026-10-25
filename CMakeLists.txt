@@ -1,11 +1,11 @@
 #	AirStrike 3D II on Hanatoka Engine: the game's executable (hanatoka_add_game) from Hanatoka's libraries and the AirStrike
-#	module (hanatoka::airstrike_game). Nothing of the game is in this repo: the player's installed copy is read at run
-#	time.
+#	module (hanatoka::airstrike_game). Nothing of the game is in this repo: the player's installed copy is set up at the
+#	first start.
 #
 #	Hanatoka: the `hanatoka` git submodule, else the sibling checkout ../hanatoka-engine (HANATOKA_DIR).
 #
 #	cmake --preset msvc && cmake --build --preset msvc-debug
-#	build/msvc/bin/Debug/airstrike3d-ii.exe [-gamefolder=FOLDER] [-dev]   (the first start asks for the game's folder)
+#	build/msvc/bin/Debug/airstrike3d-ii.exe [-setup=FOLDER_OR_ZIP] [-dev]   (the first start sets up the game's data)
 
 cmake_minimum_required(VERSION 3.28)
 
