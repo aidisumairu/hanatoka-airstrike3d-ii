@@ -1,5 +1,7 @@
 # AirStrike 3D II on Hanatoka Engine
 
+**Powered by [Hanatoka Engine](https://github.com/aidisumairu/hanatoka-engine)**
+
 A native rebuild of DivoGames' **AirStrike 3D II** on [Hanatoka Engine](https://github.com/aidisumairu/hanatoka-engine),
 from the reverse engineering of the original. **Nothing of the game is in this repo**: you need your own copy of the
 full version.
