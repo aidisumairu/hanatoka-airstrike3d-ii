@@ -42,6 +42,12 @@ and THIRD_PARTY_NOTICES.txt; nothing of the game):
     cmake --build --preset msvc-release
     cpack --config build/msvc/CPackConfig.cmake -C Release
 
+On Linux (CMake 4.2+, with `appimagetool` and `patchelf` on the PATH) the same makes an AppImage in
+`build/linux/package/`:
+
+    cmake --preset linux && cmake --build --preset linux-release
+    cpack --config build/linux/CPackConfig.cmake -C Release
+
 **The first start** asks for your game: the folder it is installed in, or a zip of that folder (or drop either on the
 window). Hanatoka checks the version and copies the game's `data` folder into its own user folder
 (`%APPDATA%\Hanatoka\airstrike3d-ii`, or `user\` next to the executable with `-portable`), then plays from that copy.
