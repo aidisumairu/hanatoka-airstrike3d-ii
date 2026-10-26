@@ -36,6 +36,12 @@ Hanatoka Engine is a git submodule (`hanatoka/`), which has libhanahanu as its o
     cmake --build --preset msvc-debug
     build/msvc/bin/Debug/airstrike3d-ii.exe
 
+The player package, a zip in `build/msvc/package/` (the executable, the Direct3D 12 runtime in `D3D12\`, LICENSE.txt
+and THIRD_PARTY_NOTICES.txt; nothing of the game):
+
+    cmake --build --preset msvc-release
+    cpack --config build/msvc/CPackConfig.cmake -C Release
+
 **The first start** asks for your game: the folder it is installed in, or a zip of that folder (or drop either on the
 window). Hanatoka checks the version and copies the game's `data` folder into its own user folder
 (`%APPDATA%\Hanatoka\airstrike3d-ii`, or `user\` next to the executable with `-portable`), then plays from that copy.

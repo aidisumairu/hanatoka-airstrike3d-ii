@@ -28,3 +28,4 @@ hanatoka_add_game(hanatoka_airstrike3d_ii
 	SOURCES source/Main.cpp
 	WIN32)		# no console window for players (a terminal that starts it still gets the log)
 target_link_libraries(hanatoka_airstrike3d_ii PRIVATE hanatoka::airstrike_game)
+hanatoka_package_game(hanatoka_airstrike3d_ii)		# the player zip: cpack --config build/msvc/CPackConfig.cmake -C Release
