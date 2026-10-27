@@ -1,5 +1,6 @@
 /*
-*	AirStrike 3D II: the title's description (supported versions by their archives' SHA-1) on the AirStrike module.
+*	AirStrike 3D II: the title's description (supported versions by their archives' SHA-1; their data files,
+*	files-*.inc, set up a zip in any layout) on the AirStrike module.
 */
 
 #include "airstrike/game/AirStrikeGame.h"
@@ -52,15 +53,19 @@ namespace
 			{ "Sam", 100000, 1 }, { "Jennifer", 75000, 1 }, { "Turner", 50000, 1 }, { "Linda", 30000, 0 } };
 		title.mHelicopterNames = { "Green Viper", "Sky Keeper", "Steel Falcon", "Venomous Thorn", "DG 17-F", "Lava Hammer" };
 		// The radio talk and the information pages are read from the player's executable (both data releases ship this one)
-		title.mExecutable = { "AirStrike3D II.exe", "2a079c4a07b0265cf4e4823d937fe17cde9eb8dd" };
+		title.mExecutable = { "AirStrike3D II.exe", "2a079c4a07b0265cf4e4823d937fe17cde9eb8dd", 663552 };
 		title.mVersions.push_back({ "2.51", {
 			{ "data/pak0.apk", "39deddc3d0b26b2af946bdac5db2d155fbfb5c70" },
 			{ "data/pak1.apk", "04777a73fbe40da0760a44caf8ebfee17a69a947" },
-			{ "data/pak2.apk", "26454d655974464b4e89d0f5f9b01bd8551deb61" } } });
+			{ "data/pak2.apk", "26454d655974464b4e89d0f5f9b01bd8551deb61" } }, {
+#include "files-2.51.inc"
+			} });
 		title.mVersions.push_back({ "2.51 (another data release)", {
 			{ "data/pak0.apk", "39deddc3d0b26b2af946bdac5db2d155fbfb5c70" },
 			{ "data/pak1.apk", "b06f1a75d1c5770ed31d2b2051cbd8d55e2db3d5" },
-			{ "data/pak2.apk", "fc92914ba8b3e15a7a5c04436b9dc21576a505ba" } } });
+			{ "data/pak2.apk", "fc92914ba8b3e15a7a5c04436b9dc21576a505ba" } }, {
+#include "files-2.51-other.inc"
+			} });
 		return title;
 	}
 }
