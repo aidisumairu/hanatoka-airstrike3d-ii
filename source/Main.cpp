@@ -9,6 +9,11 @@
 #include <string>
 
 
+namespace hanatoka::embedded
+{
+	std::vector<std::span<const uint8_t>> touchArt();		// source/airstrike2_touch_ui/svg (hanatoka_embed_touch_art)
+}
+
 namespace
 {
 	hanatoka::airstrike::AirStrikeTitle makeTitle()
@@ -17,7 +22,7 @@ namespace
 		title.mInfo.mName = "AirStrike 3D II";
 		title.mInfo.mOrganization = "Hanatoka";
 		title.mInfo.mFolderName = "airstrike3d-ii";
-		title.mInfo.mVersion = "0.1.0";
+		title.mInfo.mVersion = "1.0.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3DII;
 		title.mLogoImage = "gfx\\logo.tga";
 		title.mMenus = true;
@@ -66,6 +71,7 @@ namespace
 			{ "data/pak2.apk", "fc92914ba8b3e15a7a5c04436b9dc21576a505ba" } }, {
 #include "files-2.51-other.inc"
 			} });
+		title.mTouchArt = hanatoka::embedded::touchArt();
 		return title;
 	}
 }

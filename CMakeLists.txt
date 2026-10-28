@@ -10,7 +10,7 @@
 cmake_minimum_required(VERSION 3.28)
 
 project(HanatokaAirStrike3DII
-	VERSION 0.1.0
+	VERSION 1.0.0
 	DESCRIPTION "AirStrike 3D II on Hanatoka Engine"
 	LANGUAGES C CXX)
 
@@ -28,4 +28,5 @@ hanatoka_add_game(hanatoka_airstrike3d_ii
 	SOURCES source/Main.cpp
 	WIN32)		# no console window for players (a terminal that starts it still gets the log)
 target_link_libraries(hanatoka_airstrike3d_ii PRIVATE hanatoka::airstrike_game)
+hanatoka_embed_touch_art(hanatoka_airstrike3d_ii source/airstrike2_touch_ui/svg)		# the touch controls' art (the user's own; generate_assets.py beside it)
 hanatoka_package_game(hanatoka_airstrike3d_ii)		# the player package: cpack --config build/<preset>/CPackConfig.cmake -C Release (Windows zip, Linux AppImage; Android: --target apk)
